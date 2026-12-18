@@ -73,4 +73,3 @@ The GitHub Actions workflow (`.github/workflows/network-ci.yml`) runs the genera
 - [Whitepaper](documentation/whitepaper.pdf)
 - [Network diagram](documentation/network_diagram.pdf)
 - [Testing results](documentation/testing_results.md)
-- [Testing results PDF preview](documentation/testing_results_preview.pdf)
